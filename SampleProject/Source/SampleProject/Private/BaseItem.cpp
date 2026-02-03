@@ -70,13 +70,17 @@ void ABaseItem::ActivateItem(AActor* Activator)
 
     if (Particle)
     {
-        FTimerHandle DestroyParticleTimerhandle;
+        TWeakObjectPtr<UParticleSystemComponent> WeakParticle = Particle;
 
+        FTimerHandle DestroyParticleTimerHandle;
         GetWorld()->GetTimerManager().SetTimer(
-            DestroyParticleTimerhandle,
-            [Particle]()
+            DestroyParticleTimerHandle,
+            [WeakParticle]()
         {
-            Particle->DestroyComponent();
+            if (WeakParticle.IsValid())
+            {
+                WeakParticle->DestroyComponent();
+            }
         },
             2.0f,
             false

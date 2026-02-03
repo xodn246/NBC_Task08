@@ -1,4 +1,4 @@
-"D:\NBC_CLASS\SampleProject\Intermediate\Build\Win64\x64\SampleProjectEditor\Development\UnrealEd\SharedPCH.UnrealEd.Project.ValApi.Cpp20.cpp"
+"G:\NBC\NBC_CLASS\SampleProject\Intermediate\Build\Win64\x64\SampleProjectEditor\Development\UnrealEd\SharedPCH.UnrealEd.Project.ValApi.Cpp20.cpp"
 /I "."
 /I "..\Intermediate\Build\Win64\UnrealEditor\Inc\UnrealEd\UHT"
 /I "Programs\UnrealLightmass\Public"
@@ -298,10 +298,10 @@
 /external:I "C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\um"
 /external:I "C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\winrt"
 /Yc"SharedPCH.UnrealEd.Project.ValApi.Cpp20.h"
-/Fp"D:\NBC_CLASS\SampleProject\Intermediate\Build\Win64\x64\SampleProjectEditor\Development\UnrealEd\SharedPCH.UnrealEd.Project.ValApi.Cpp20.h.pch"
-/Fo"D:\NBC_CLASS\SampleProject\Intermediate\Build\Win64\x64\SampleProjectEditor\Development\UnrealEd\SharedPCH.UnrealEd.Project.ValApi.Cpp20.h.obj"
-/experimental:log "D:\NBC_CLASS\SampleProject\Intermediate\Build\Win64\x64\SampleProjectEditor\Development\UnrealEd\SharedPCH.UnrealEd.Project.ValApi.Cpp20.h.sarif"
-/sourceDependencies "D:\NBC_CLASS\SampleProject\Intermediate\Build\Win64\x64\SampleProjectEditor\Development\UnrealEd\SharedPCH.UnrealEd.Project.ValApi.Cpp20.h.dep.json"
+/Fp"G:\NBC\NBC_CLASS\SampleProject\Intermediate\Build\Win64\x64\SampleProjectEditor\Development\UnrealEd\SharedPCH.UnrealEd.Project.ValApi.Cpp20.h.pch"
+/Fo"G:\NBC\NBC_CLASS\SampleProject\Intermediate\Build\Win64\x64\SampleProjectEditor\Development\UnrealEd\SharedPCH.UnrealEd.Project.ValApi.Cpp20.h.obj"
+/experimental:log "G:\NBC\NBC_CLASS\SampleProject\Intermediate\Build\Win64\x64\SampleProjectEditor\Development\UnrealEd\SharedPCH.UnrealEd.Project.ValApi.Cpp20.h.sarif"
+/sourceDependencies "G:\NBC\NBC_CLASS\SampleProject\Intermediate\Build\Win64\x64\SampleProjectEditor\Development\UnrealEd\SharedPCH.UnrealEd.Project.ValApi.Cpp20.h.dep.json"
 /d2ssa-cfg-question-
 /Zc:inline
 /nologo

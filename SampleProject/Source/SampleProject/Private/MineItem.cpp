@@ -74,7 +74,7 @@ void AMineItem::Explode()
 
     Destroy();
 
-    if (Particle)
+    /*if (Particle)
     {
         FTimerHandle DestroyParticleTimerhandle;
 
@@ -83,6 +83,24 @@ void AMineItem::Explode()
             [Particle]()
             {
             Particle->DestroyComponent();
+            },
+            2.0f,
+            false
+        );
+    }*/
+    if (Particle)
+    {
+        TWeakObjectPtr<UParticleSystemComponent> WeakParticle = Particle;
+
+        FTimerHandle DestroyParticleTimerHandle;
+        GetWorld()->GetTimerManager().SetTimer(
+            DestroyParticleTimerHandle,
+            [WeakParticle]()
+            {
+                if (WeakParticle.IsValid())
+                {
+                    WeakParticle->DestroyComponent();
+                }
             },
             2.0f,
             false

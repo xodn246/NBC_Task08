@@ -19,13 +19,11 @@
 			"SmallCoinItem.gen.cpp.obj",
 			"SpawnVolume.gen.cpp.obj",
 			"PerModuleInline.gen.cpp.obj",
-			"BaseItem.cpp.obj",
 			"BigCoinItem.cpp.obj",
 			"CoinItem.cpp.obj",
 			"HealingItem.cpp.obj",
 			"ItemInterface.cpp.obj",
 			"ItemSpawnRow.cpp.obj",
-			"MineItem.cpp.obj",
 			"SampleCharacter.cpp.obj",
 			"SampleGameInstance.cpp.obj",
 			"SampleGameMode.cpp.obj",
@@ -34,7 +32,9 @@
 			"SlowItem.cpp.obj",
 			"SmallCoinItem.cpp.obj",
 			"SpawnVolume.cpp.obj",
-			"SampleProject.cpp.obj"
+			"SampleProject.cpp.obj",
+			"BaseItem.cpp.obj",
+			"MineItem.cpp.obj"
 		]
 	}
 }

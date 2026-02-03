@@ -1,8 +1,8 @@
 {
 	"SourceFiles": [
-		"G:\\NBC\\NBC_CLASS\\SampleProject\\Source\\SampleProject\\SampleProject.Build.cs",
-		"G:\\NBC\\NBC_CLASS\\SampleProject\\Source\\SampleProject.Target.cs",
-		"G:\\NBC\\NBC_CLASS\\SampleProject\\Source\\SampleProjectEditor.Target.cs"
+		"G:\\NBC\\Task\\Task08\\NBC_Task08\\SampleProject\\Source\\SampleProject\\SampleProject.Build.cs",
+		"G:\\NBC\\Task\\Task08\\NBC_Task08\\SampleProject\\Source\\SampleProject.Target.cs",
+		"G:\\NBC\\Task\\Task08\\NBC_Task08\\SampleProject\\Source\\SampleProjectEditor.Target.cs"
 	],
 	"EngineVersion": "5.5.4"
 }
