@@ -1,0 +1,34 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "g:\\nbc\\nbc_class\\sampleproject\\source\\sampleproject\\private\\samplegamemode.cpp",
+        "ProvidedModule": "",
+        "PCH": "g:\\nbc\\nbc_class\\sampleproject\\intermediate\\build\\win64\\x64\\sampleproject\\development\\engine\\sharedpch.engine.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "g:\\nbc\\nbc_class\\sampleproject\\intermediate\\build\\win64\\x64\\unrealgame\\development\\sampleproject\\definitions.sampleproject.h",
+            "g:\\nbc\\nbc_class\\sampleproject\\source\\sampleproject\\public\\samplegamemode.h",
+            "d:\\ue_5.5\\engine\\source\\runtime\\engine\\classes\\gameframework\\gamemode.h",
+            "d:\\ue_5.5\\engine\\source\\runtime\\engine\\classes\\gameframework\\gamemodebase.h",
+            "d:\\ue_5.5\\engine\\source\\runtime\\engine\\classes\\engine\\serverstatreplicator.h",
+            "d:\\ue_5.5\\engine\\intermediate\\build\\win64\\unrealgame\\inc\\engine\\uht\\serverstatreplicator.generated.h",
+            "d:\\ue_5.5\\engine\\intermediate\\build\\win64\\unrealgame\\inc\\engine\\uht\\gamemodebase.generated.h",
+            "d:\\ue_5.5\\engine\\intermediate\\build\\win64\\unrealgame\\inc\\engine\\uht\\gamemode.generated.h",
+            "g:\\nbc\\nbc_class\\sampleproject\\intermediate\\build\\win64\\unrealgame\\inc\\sampleproject\\uht\\samplegamemode.generated.h",
+            "g:\\nbc\\nbc_class\\sampleproject\\source\\sampleproject\\public\\samplecharacter.h",
+            "d:\\ue_5.5\\engine\\source\\runtime\\engine\\classes\\gameframework\\character.h",
+            "d:\\ue_5.5\\engine\\source\\runtime\\engine\\classes\\gameframework\\charactermovementreplication.h",
+            "d:\\ue_5.5\\engine\\source\\runtime\\net\\core\\public\\net\\core\\nettoken\\nettokenexportcontext.h",
+            "d:\\ue_5.5\\engine\\source\\runtime\\experimental\\iris\\core\\public\\iris\\serialization\\irisobjectreferencepackagemap.h",
+            "d:\\ue_5.5\\engine\\intermediate\\build\\win64\\unrealgame\\inc\\iriscore\\uht\\irisobjectreferencepackagemap.generated.h",
+            "d:\\ue_5.5\\engine\\intermediate\\build\\win64\\unrealgame\\inc\\engine\\uht\\charactermovementreplication.generated.h",
+            "d:\\ue_5.5\\engine\\source\\runtime\\engine\\classes\\gameframework\\rootmotionsource.h",
+            "d:\\ue_5.5\\engine\\intermediate\\build\\win64\\unrealgame\\inc\\engine\\uht\\rootmotionsource.generated.h",
+            "d:\\ue_5.5\\engine\\intermediate\\build\\win64\\unrealgame\\inc\\engine\\uht\\character.generated.h",
+            "g:\\nbc\\nbc_class\\sampleproject\\intermediate\\build\\win64\\unrealgame\\inc\\sampleproject\\uht\\samplecharacter.generated.h",
+            "g:\\nbc\\nbc_class\\sampleproject\\source\\sampleproject\\public\\sampleplayercontroller.h",
+            "g:\\nbc\\nbc_class\\sampleproject\\intermediate\\build\\win64\\unrealgame\\inc\\sampleproject\\uht\\sampleplayercontroller.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

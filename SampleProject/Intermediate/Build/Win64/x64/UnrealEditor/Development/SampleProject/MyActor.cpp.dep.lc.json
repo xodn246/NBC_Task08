@@ -1,0 +1,15 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\nbc_class\\sampleproject\\source\\sampleproject\\private\\myactor.cpp",
+        "ProvidedModule": "",
+        "PCH": "d:\\nbc_class\\sampleproject\\intermediate\\build\\win64\\x64\\sampleprojecteditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "d:\\nbc_class\\sampleproject\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\sampleproject\\definitions.sampleproject.h",
+            "d:\\nbc_class\\sampleproject\\source\\sampleproject\\public\\myactor.h",
+            "d:\\nbc_class\\sampleproject\\intermediate\\build\\win64\\unrealeditor\\inc\\sampleproject\\uht\\myactor.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

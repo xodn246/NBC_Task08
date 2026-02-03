@@ -1,0 +1,17 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "g:\\nbc\\nbc_class\\sampleproject\\intermediate\\build\\win64\\unrealeditor\\inc\\sampleproject\\uht\\spawnvolume.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "g:\\nbc\\nbc_class\\sampleproject\\intermediate\\build\\win64\\x64\\sampleprojecteditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "g:\\nbc\\nbc_class\\sampleproject\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\sampleproject\\definitions.sampleproject.h",
+            "g:\\nbc\\nbc_class\\sampleproject\\source\\sampleproject\\public\\spawnvolume.h",
+            "g:\\nbc\\nbc_class\\sampleproject\\source\\sampleproject\\public\\itemspawnrow.h",
+            "g:\\nbc\\nbc_class\\sampleproject\\intermediate\\build\\win64\\unrealeditor\\inc\\sampleproject\\uht\\itemspawnrow.generated.h",
+            "g:\\nbc\\nbc_class\\sampleproject\\intermediate\\build\\win64\\unrealeditor\\inc\\sampleproject\\uht\\spawnvolume.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

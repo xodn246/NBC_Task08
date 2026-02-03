@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\SampleProject.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\SampleProject.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\SampleProjectEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\.vsconfig" />
+    <None Include="..\..\UpgradeLog.htm" />
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\SampleProject">
+      <UniqueIdentifier>{C392BECD-3B8F-3A4F-B3DA-0B17CF96AA88}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\SampleProject\SampleProject.Build.cs">
+      <Filter>Source\SampleProject</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\SampleProject\SampleProject.cpp">
+      <Filter>Source\SampleProject</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\SampleProject\SampleProject.h">
+      <Filter>Source\SampleProject</Filter>
+    </ClCompile>
+    <Filter Include="Source\SampleProject\Private">
+      <UniqueIdentifier>{9FE8A909-164E-3625-AB92-53BB96F04CC3}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\SampleProject\Private\BaseItem.cpp">
+      <Filter>Source\SampleProject\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\SampleProject\Private\BigCoinItem.cpp">
+      <Filter>Source\SampleProject\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\SampleProject\Private\CoinItem.cpp">
+      <Filter>Source\SampleProject\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\SampleProject\Private\HealingItem.cpp">
+      <Filter>Source\SampleProject\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\SampleProject\Private\ItemInterface.cpp">
+      <Filter>Source\SampleProject\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\SampleProject\Private\ItemSpawnRow.cpp">
+      <Filter>Source\SampleProject\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\SampleProject\Private\MineItem.cpp">
+      <Filter>Source\SampleProject\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\SampleProject\Private\SampleCharacter.cpp">
+      <Filter>Source\SampleProject\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\SampleProject\Private\SampleGameInstance.cpp">
+      <Filter>Source\SampleProject\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\SampleProject\Private\SampleGameMode.cpp">
+      <Filter>Source\SampleProject\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\SampleProject\Private\SampleGameState.cpp">
+      <Filter>Source\SampleProject\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\SampleProject\Private\SamplePlayerController.cpp">
+      <Filter>Source\SampleProject\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\SampleProject\Private\SlowItem.cpp">
+      <Filter>Source\SampleProject\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\SampleProject\Private\SmallCoinItem.cpp">
+      <Filter>Source\SampleProject\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\SampleProject\Private\SpawnVolume.cpp">
+      <Filter>Source\SampleProject\Private</Filter>
+    </ClCompile>
+    <Filter Include="Source\SampleProject\Public">
+      <UniqueIdentifier>{3308499A-7688-36D8-8E44-E63A55B7A046}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\SampleProject\Public\BaseItem.h">
+      <Filter>Source\SampleProject\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\SampleProject\Public\BigCoinItem.h">
+      <Filter>Source\SampleProject\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\SampleProject\Public\CoinItem.h">
+      <Filter>Source\SampleProject\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\SampleProject\Public\HealingItem.h">
+      <Filter>Source\SampleProject\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\SampleProject\Public\ItemInterface.h">
+      <Filter>Source\SampleProject\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\SampleProject\Public\ItemSpawnRow.h">
+      <Filter>Source\SampleProject\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\SampleProject\Public\MineItem.h">
+      <Filter>Source\SampleProject\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\SampleProject\Public\SampleCharacter.h">
+      <Filter>Source\SampleProject\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\SampleProject\Public\SampleGameInstance.h">
+      <Filter>Source\SampleProject\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\SampleProject\Public\SampleGameMode.h">
+      <Filter>Source\SampleProject\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\SampleProject\Public\SampleGameState.h">
+      <Filter>Source\SampleProject\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\SampleProject\Public\SamplePlayerController.h">
+      <Filter>Source\SampleProject\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\SampleProject\Public\SlowItem.h">
+      <Filter>Source\SampleProject\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\SampleProject\Public\SmallCoinItem.h">
+      <Filter>Source\SampleProject\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\SampleProject\Public\SpawnVolume.h">
+      <Filter>Source\SampleProject\Public</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

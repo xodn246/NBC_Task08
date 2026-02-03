@@ -1,0 +1,21 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "g:\\nbc\\nbc_class\\sampleproject\\intermediate\\build\\win64\\unrealeditor\\inc\\sampleproject\\uht\\samplegamestatebase.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "g:\\nbc\\nbc_class\\sampleproject\\intermediate\\build\\win64\\x64\\sampleprojecteditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "g:\\nbc\\nbc_class\\sampleproject\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\sampleproject\\definitions.sampleproject.h",
+            "g:\\nbc\\nbc_class\\sampleproject\\source\\sampleproject\\public\\samplegamestatebase.h",
+            "d:\\ue_5.5\\engine\\source\\runtime\\engine\\classes\\gameframework\\gamestatebase.h",
+            "d:\\ue_5.5\\engine\\source\\runtime\\engine\\classes\\gameframework\\gamemodebase.h",
+            "d:\\ue_5.5\\engine\\source\\runtime\\engine\\classes\\engine\\serverstatreplicator.h",
+            "d:\\ue_5.5\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\serverstatreplicator.generated.h",
+            "d:\\ue_5.5\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\gamemodebase.generated.h",
+            "d:\\ue_5.5\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\gamestatebase.generated.h",
+            "g:\\nbc\\nbc_class\\sampleproject\\intermediate\\build\\win64\\unrealeditor\\inc\\sampleproject\\uht\\samplegamestatebase.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

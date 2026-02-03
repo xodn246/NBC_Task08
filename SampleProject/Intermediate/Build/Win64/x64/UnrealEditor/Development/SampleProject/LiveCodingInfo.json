@@ -1,0 +1,40 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.SampleProject.cpp.obj": [
+			"BaseItem.gen.cpp.obj",
+			"BigCoinItem.gen.cpp.obj",
+			"CoinItem.gen.cpp.obj",
+			"HealingItem.gen.cpp.obj",
+			"ItemInterface.gen.cpp.obj",
+			"ItemSpawnRow.gen.cpp.obj",
+			"MineItem.gen.cpp.obj",
+			"SampleCharacter.gen.cpp.obj",
+			"SampleGameInstance.gen.cpp.obj",
+			"SampleGameMode.gen.cpp.obj",
+			"SampleGameState.gen.cpp.obj",
+			"SamplePlayerController.gen.cpp.obj",
+			"SampleProject.init.gen.cpp.obj",
+			"SlowItem.gen.cpp.obj",
+			"SmallCoinItem.gen.cpp.obj",
+			"SpawnVolume.gen.cpp.obj",
+			"PerModuleInline.gen.cpp.obj",
+			"BaseItem.cpp.obj",
+			"BigCoinItem.cpp.obj",
+			"CoinItem.cpp.obj",
+			"HealingItem.cpp.obj",
+			"ItemInterface.cpp.obj",
+			"ItemSpawnRow.cpp.obj",
+			"MineItem.cpp.obj",
+			"SampleCharacter.cpp.obj",
+			"SampleGameInstance.cpp.obj",
+			"SampleGameMode.cpp.obj",
+			"SampleGameState.cpp.obj",
+			"SamplePlayerController.cpp.obj",
+			"SlowItem.cpp.obj",
+			"SmallCoinItem.cpp.obj",
+			"SpawnVolume.cpp.obj",
+			"SampleProject.cpp.obj"
+		]
+	}
+}

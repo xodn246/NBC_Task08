@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "SampleProject",
+			"Path": "..\\Source\\SampleProject.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "SampleProjectEditor",
+			"Path": "..\\Source\\SampleProjectEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

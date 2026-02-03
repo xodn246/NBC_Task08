@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\nbc_class\\sampleproject\\source\\sampleproject\\sampleproject.cpp",
+        "ProvidedModule": "",
+        "PCH": "d:\\nbc_class\\sampleproject\\intermediate\\build\\win64\\x64\\sampleproject\\debuggame\\engine\\sharedpch.engine.project.nonoptimized.valapi.cpp20.h.pch",
+        "Includes": [
+            "d:\\nbc_class\\sampleproject\\intermediate\\build\\win64\\x64\\unrealgame\\debuggame\\sampleproject\\definitions.sampleproject.h",
+            "d:\\nbc_class\\sampleproject\\source\\sampleproject\\sampleproject.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

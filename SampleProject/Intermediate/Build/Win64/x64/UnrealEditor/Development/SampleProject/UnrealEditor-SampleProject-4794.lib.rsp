@@ -1,0 +1,16 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/DEF
+/NAME:"UnrealEditor-SampleProject-4794.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"D:\NBC_CLASS\SampleProject\Intermediate\Build\Win64\x64\SampleProjectEditor\Development\UnrealEd\SharedPCH.UnrealEd.Project.ValApi.Cpp20.h.obj"
+"D:\NBC_CLASS\SampleProject\Intermediate\Build\Win64\x64\UnrealEditor\Development\SampleProject\A_Item.gen.cpp.obj"
+"D:\NBC_CLASS\SampleProject\Intermediate\Build\Win64\x64\UnrealEditor\Development\SampleProject\SampleProject.init.gen.cpp.obj"
+"D:\NBC_CLASS\SampleProject\Intermediate\Build\Win64\x64\UnrealEditor\Development\SampleProject\SampleProject.cpp.obj"
+"D:\NBC_CLASS\SampleProject\Intermediate\Build\Win64\x64\UnrealEditor\Development\SampleProject\A_Item.cpp.obj"
+"D:\NBC_CLASS\SampleProject\Intermediate\Build\Win64\x64\UnrealEditor\Development\SampleProject\PerModuleInline.gen.cpp.obj"
+"D:\NBC_CLASS\SampleProject\Intermediate\Build\Win64\x64\UnrealEditor\Development\SampleProject\Default.rc2.res"
+/OUT:"D:\NBC_CLASS\SampleProject\Intermediate\Build\Win64\x64\UnrealEditor\Development\SampleProject\UnrealEditor-SampleProject-4794.lib"

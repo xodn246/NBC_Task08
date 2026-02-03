@@ -1,0 +1,15 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\nbc_class\\sampleproject\\source\\sampleproject\\private\\a_item.cpp",
+        "ProvidedModule": "",
+        "PCH": "d:\\nbc_class\\sampleproject\\intermediate\\build\\win64\\x64\\sampleproject\\development\\engine\\sharedpch.engine.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "d:\\nbc_class\\sampleproject\\intermediate\\build\\win64\\x64\\unrealgame\\development\\sampleproject\\definitions.sampleproject.h",
+            "d:\\nbc_class\\sampleproject\\source\\sampleproject\\public\\a_item.h",
+            "d:\\nbc_class\\sampleproject\\intermediate\\build\\win64\\unrealgame\\inc\\sampleproject\\uht\\a_item.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
